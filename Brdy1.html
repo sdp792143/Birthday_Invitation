@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Fredoka+One&display=swap" rel="stylesheet">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Birthday Invitation</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: #fceaff;
+        overflow-x: hidden;
+    }
+
+    /* Animated Balloon Background */
+    .balloon {
+        position: absolute;
+        bottom: -150px;
+        width: 80px;
+        height: 100px;
+        background-color: rgba(255, 0, 128, 0.7);
+        border-radius: 50% 50% 45% 45%;
+        animation: rise 10s linear infinite;
+        box-shadow: inset -8px -12px 0 rgba(0,0,0,0.2);
+    }
+
+    @keyframes rise {
+        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(-120vh) rotate(20deg); opacity: 0.5; }
+    }
+
+    .container {
+        position: relative;
+        z-index: 10;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-family: 'Pacifico', cursive;
+        font-size: 3rem;
+        color: #4a0035;
+        text-shadow: 3px 3px 6px rgba(0,0,0,0.2);
+        margin-bottom: 0;
+    }
+
+    h2 {
+        font-family: 'Fredoka One', cursive;
+        font-size: 1.8rem;
+        color: #4a0035;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        margin-top: 5px;
+    }
+
+    .box { border: 6px solid #ff80c8; border-radius: 25px; box-shadow: 0 0 15px rgba(255,0,120,0.4);
+        background: linear-gradient(135deg, #ffe0f7, #ffd8c2, #d9f5ff, #e8ffd9); background-size: 300% 300%; animation: cardGlow 8s ease infinite;
+        max-width: 450px;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        font-family: 'Dancing Script', cursive; font-weight: 600;
+        font-size: 1.45rem; font-weight: 700;
+        color: #4a0035;
+        text-align: center;
+     color: #3b0030; text-shadow: 1px 1px 3px rgba(255,255,255,0.7); }
+
+    .loc-btn {
+        display: inline-block;
+        margin-top: 15px;
+        background: #ff0080;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: 0.3s;
+    }
+
+    .loc-btn:hover {
+        background: #d10078;
+    }
+
+    .toy {
+        position: absolute;
+        bottom: -120px;
+        font-size: 50px;
+        animation: toyFloat 12s linear infinite;
+        opacity: 0.9;
+    }
+
+    @keyframes toyFloat {
+        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(-130vh) rotate(-20deg); opacity: 0.3; }
+    }
+
+    /* Colorful gradient background */
+    body {
+        background: linear-gradient(135deg, #ffdef2, #ffe7c7, #d7f4ff, #e6ffe2);
+        background-size: 400% 400%;
+        animation: bgMove 12s ease infinite;
+    }
+
+    @keyframes bgMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    @media (max-width: 600px) {
+        h1 { font-size: 2.2rem; }
+        h2 { font-size: 1.4rem; }
+        .box {
+            max-width: 90%;
+            padding: 15px;
+            font-size: 1.35rem; 
+            border-radius: 15px;
+        }
+        .loc-btn {
+            padding: 10px 16px;
+            font-size: 0.9rem;
+        }
+        body { overflow-x: hidden; }
+    }
+
+    @keyframes cardGlow {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<script>
+for(let i = 0; i < 20; i++){
+    let b = document.createElement("div");
+    b.className = "balloon";
+    b.style.left = Math.random() * 100 + "vw";
+    b.style.animationDuration = (8 + Math.random()*5) + "s";
+    b.style.backgroundColor = `hsla(${Math.random()*360}, 80%, 70%, 0.8)`;
+    document.body.appendChild(b);
+}
+
+const toys = ["🧸", "🚂", "🎀", "🪀", "🍼", "🎁", "🎈"];
+for(let i = 0; i < 12; i++){
+    let t = document.createElement("div");
+    t.className = "toy";
+    t.textContent = toys[Math.floor(Math.random()*toys.length)];
+    t.style.left = Math.random()*100 + "vw";
+    t.style.animationDuration = (10 + Math.random()*6) + "s";
+    document.body.appendChild(t);
+}
+</script>
+
+<div class="container">
+    <h1>🎉 First Birthday 🎉</h1>
+    <h2>of</h2>
+    <h1>Hadvitha Vindhya Seravan</h1>
+
+    <div class="box">
+        <p><b>We happily invite you to celebrate our little angel's</b><br>
+        ✨ <span style="color:#008cff;">1st Birthday</span> ✨</p>
+
+        <p><b style='color:#003d80;'>Date:</b> <span style='color:#0066cc;'>📅 November 23rd</span></p>
+        <p><b style='color:#003d80;'>Time:</b> <span style='color:#0077e6;'>⏰ 10:00 AM</span><br>
+        <span style='color:#3399ff;'>followed by lunch 🍽️</span></p>
+
+        <p><b style='color:#003d80;'>Venue:</b> <span style='color:#3385ff;'>🏡 Main Road, Batlapalika,</span><br>
+        <span style='color:#4da6ff;'>Near Shivalayam</span></p>
+
+        <!-- ⭐ Added Beautiful Quote -->
+        <p style="font-size:1.35rem; color:#4a0040; margin-top:15px;">
+            💖 Your presence will make her day even more blessed and truly special. 💖
+        </p>
+
+        <a class="loc-btn" id="locationButton" href="#" target="_blank">📍 Locate Address</a>
+
+        <p style="margin-top:20px;">Invited by<br><b>Aadinarayana & Mounika</b></p>
+    </div>
+</div>
+
+<script>
+const latitude = 16.734661; 
+const longitude = 82.121906;
+document.getElementById("locationButton").href = `https://www.google.com/maps/?q=${latitude},${longitude}`;
+</script>
+
+</body>
+</html>
